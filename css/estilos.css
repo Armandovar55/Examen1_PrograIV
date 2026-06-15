@@ -1,0 +1,207 @@
+/* ==== Estilos Generales ==== */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* Encabezados */
+h1, h2, h3 {
+  text-align: center;
+  color: #2c3e50;
+}
+
+/* ==== Barra de navegación ====*/
+nav {
+  background-color: #34495e;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a:hover {
+  color: #f39c12
+}
+
+/* ==== Tablas ==== */
+table {
+  width: 90%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background-color: #fff;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+table th, table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+table th {
+  background-color: #2c3e50;
+  color: #fff;
+}
+
+table tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* ==== Formularios ==== */
+form {
+  width: 60%;
+  margin: 30px auto;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+form label {
+  display: inline-block;
+  width: 150px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+form input, form select {
+  width: 60%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* ==== Botones ==== */
+input[type="submit"], button {
+  background-color: #27ae60;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+input[type="submit"]:hover, button:hover {
+  background-color: #2ecc71;
+}
+
+/* ==== Mensajes ==== */
+p {
+  text-align: center;
+  font-size: 16px;
+}
+
+ul {
+  width: 60%;
+  margin: 20px auto;
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* ==== Botones ==== */
+a {
+  color: #2980b9;
+}
+
+a:hover {
+  color: #c0392b;
+}
+
+
+
+
+/* Centrar el botón de buscar */
+form input[type="submit"] {
+    display: block;
+    margin: 0 auto; /* centra horizontalmente */
+}
+
+/* Mensaje de éxito */
+.mensaje-exito {
+  width: 60%;
+  margin: 30px auto;
+  background-color: #eafaf1;
+  border: 2px solid #27ae60;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.mensaje-exito h2 {
+  color: #27ae60;
+  margin-bottom: 15px;
+}
+
+.mensaje-exito p {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+/* Contenedor de estadisticas */
+.estadisticas {
+  width: 70%;
+  margin: 30px auto;
+  background-color: #f9f9f9;
+  border: 2px solid #3498db;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Título */
+.estadisticas h2 {
+  text-align: center;
+  color: #3498db;
+  margin-bottom: 20px;
+}
+
+/* Lista */
+.estadisticas ul {
+  list-style: none;
+  padding: 0;
+}
+
+.estadisticas li {
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+  font-size: 16px;
+}
+
+.estadisticas li:last-child {
+  border-bottom: none;
+}
+
+/* Boton de regresar */
+.estadisticas button {
+  margin-top: 20px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.estadisticas button:hover {
+  background-color: #217dbb;
+}
+
+
+/* ==== Responsive ==== */
+@media (max-width: 768px) {
+  form, table {
+    width: 95%;
+  }
+
+  form label, form input, form select {
+    width: 100%;
+  }
+}
+
